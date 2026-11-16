@@ -1,4 +1,5 @@
 #include <iostream>
+#include "Timing_Cases.h"
 #include <vector>
 #include <algorithm>
 #include <random>
@@ -9,11 +10,11 @@
 
 using namespace std;
 
-enum class pivotchoice {
+/*enum class pivotchoice {
 	First,
 	Random,
 	MediumofThree
-};
+};*/
 
 string pivotName(pivotchoice choice) {
 	if (choice == pivotchoice::First) return "First";
@@ -80,7 +81,7 @@ void QS(vector<int>& data, int low, int high, pivotchoice choice, mt19937& rng, 
 }
 
 void QS(vector<int>& data, pivotchoice choice, mt19937& generator,
-		bool trace = false) {
+		bool trace/* = false*/) {
 	if (!data.empty()) {
 		QS(data, 0, static_cast<int>(data.size()) - 1, choice, generator, trace);
 	}
@@ -127,7 +128,7 @@ void runTimingCase(const string& label, const vector<int>& input,
 	}
 }
 
-int main() {
+int QuickSort_demo() {
 	random_device seedSource;
 	mt19937 generator(seedSource());
 	const vector<int> requiredFixedList = {29, 10, 14, 37, 13, 7, 42, 18, 5, 31};

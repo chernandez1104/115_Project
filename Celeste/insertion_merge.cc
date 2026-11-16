@@ -1,4 +1,5 @@
 #include <iostream>
+#include "Timing_Cases.h"
 #include <vector>
 #include <algorithm>
 #include <random>
@@ -89,7 +90,7 @@ vector<int> randomData(int size) {
 	return data;
 }
 
-int main() {
+int insertion_merge_demo() {
 	vector<int> sizes {100,1000,5000};
 	cout << left << setw(12) << "input size" << setw(18) << "conditions" << right << setw(20) << "insertion sort" << setw(18) << "merge sort" << endl;
 	cout << string(70, '-') << endl;

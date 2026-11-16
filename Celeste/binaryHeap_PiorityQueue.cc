@@ -1,4 +1,5 @@
 #include <iostream>
+#include "Timing_Cases.h"
 #include "HeapSortHeader.h"
 
 using namespace std;
@@ -145,7 +146,7 @@ void Heap::descendingHeapSort(int Arr[], int n) {
 	minHeapSize = n;
 }
 
-int main() {
+int binaryHeap_PriorityQueue_demo() {
 	Heap myheap;
 	int n = 0;
 	int choice;

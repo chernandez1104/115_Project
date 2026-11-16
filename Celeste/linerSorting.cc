@@ -1,4 +1,5 @@
 #include <iostream>
+#include "Timing_Cases.h"
 #include <stdexcept>
 #include <fstream>
 #include <sstream>
@@ -18,17 +19,17 @@ struct Record {
 	size_t row;
 };
 
-enum class Placement {
+/*enum class Placement {
 	reverseTravel, 
 	fowradExperiment
-};
+};*/
 
-struct Radix {
+/*struct Radix {
 	vector<int> val;
 	vector<int> first;
 	vector<int> second;
 	size_t passes = 0;
-};
+};*/
 
 struct Bucket {
 	vector<double> val;
@@ -504,7 +505,7 @@ void SectionE(const vector<int>& dataA, const vector<int>& dataB, const vector<d
 	cout << "Valid interval [0, 0] count = " << zeroStartTest << endl;
 }
 
-int main() {
+int liner_sorting_demo() {
 	vector<int> dataA = ReadIntCvs("Dataset A.csv");
 	vector<int> dataB = ReadIntCvs("Dataset B.csv");
 	vector<int> dataC = ReadIntCvs("Dataset C.csv");
