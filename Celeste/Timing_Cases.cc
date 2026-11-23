@@ -34,26 +34,27 @@ void run(int algorithm, vector<int>& data, Count* comparisons) {
 			if (!data.empty()) 
 				mergeSort(data, 0, static_cast<int>(data.size()) - 1); 
 				break;
-		case 4: case 5: case 6: { 
+		case 4: { 
 						// Initialize random number generator with a fixed seed (115) for reproducibility
-						mt19937 generator(115); 
+						//mt19937 generator(115); 
 						// Map algorithm ID to the corresponding QuickSort pivot selection strategy
-						pivotchoice choice = algorithm == 4 ? pivotchoice::First : algorithm == 5 ? pivotchoice::Random : pivotchoice::MediumofThree; 
+						//pivotchoice choice = algorithm == 4 ? pivotchoice::First : algorithm == 5 ? pivotchoice::Random : pivotchoice::MediumofThree; 
 						//runs quicksort
-						QS(data, choice, generator, false); 
+						//QS(data, choice, generator, false); 
+						QS(data); //medium of three
 						break; 
 					}
-		case 7: { 
+		case 5: { 
 				// Instantiate Heap object and sort the underlying raw array of the vector
 				Heap myheap; 
 				myheap.ascendingHeapSort(data.data(), static_cast<int>(data.size())); 
 				break; 
 			}
-		case 8: 
+		case 6: 
 			// runs count sort
 			data = CS(data, static_cast<int>(data.size()) - 1); 
 			break;
-		case 9: 
+		case 7: 
 			//runs radix sort
 			data = RS(data, 10, Placement::reverseTravel).val; 
 			break;
@@ -74,8 +75,8 @@ int main(int argc, char* argv[]) {
 			} 
 		}
 		const int repetitions = 100; //number of times repeated
-		//puts names to algorithms based on id 0-9
-		const vector<string> names = {"Insertion","Selection","Bubble","Merge","Quick first","Quick random","Quick median-of-three","Heap","Counting","Radix"};
+		//puts names to algorithms based on id 0-7
+		const vector<string> names = {"Insertion","Selection","Bubble","Merge","Quick median-of-three","Heap","Counting","Radix"};
 		//opens csv file and makesure it is opened corrctly
 		ofstream csv("sorting_results.csv");
 		if (!csv) throw runtime_error("Could not open sorting_results.csv");
