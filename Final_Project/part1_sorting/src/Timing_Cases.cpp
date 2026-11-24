@@ -35,7 +35,7 @@ void run(int algorithm, vector<int>& data, Count* comparisons) {
 				mergeSort(data, 0, static_cast<int>(data.size()) - 1);
 			break;
 		case 4: {
-				QS(data); //medium of three
+				QuickSort(data); //medium of three
 				break;
 			}
 		case 5: {
