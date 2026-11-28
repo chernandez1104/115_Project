@@ -1,169 +1,169 @@
 input_size,case,input_type,algorithm,repetitions,average_time_microseconds,average_key_comparisons,time_per_comparison_microseconds
-100,best,sorted,Insertion,100,0.272930,0.000000,
-100,average,random_permutations,Insertion,100,5.173690,0.000000,
-100,worst,reverse,Insertion,100,7.152100,0.000000,
-100,best,sorted_order_independent,Selection,100,18.422360,4950.000000,0.003722
-100,average,random_permutations,Selection,100,19.270880,4950.000000,0.003893
-100,worst,reverse_order_independent,Selection,100,17.740210,4950.000000,0.003584
-100,best,sorted,Bubble,100,0.261460,99.000000,0.002641
-100,average,random_permutations,Bubble,100,19.179230,4879.200000,0.003931
-100,worst,reverse,Bubble,100,13.645700,4950.000000,0.002757
-100,best,sorted_representative,Merge,100,10.452860,0.000000,
-100,average,random_permutations,Merge,100,14.353990,0.000000,
-100,worst,reverse_representative,Merge,100,10.179360,0.000000,
-100,best,sorted_candidate,Quick median-of-three,100,1.967620,606.000000,0.003247
-100,average,random_permutations,Quick median-of-three,100,5.421560,788.510000,0.006876
-100,worst,all_equal,Quick median-of-three,100,7.257980,5148.000000,0.001410
-100,best,all_equal,Heap,100,0.839820,294.000000,0.002857
-100,average,random_permutations,Heap,100,6.999120,1026.570000,0.006818
-100,worst,reverse_representative,Heap,100,3.136330,944.000000,0.003322
-100,best,sorted_order_independent,Counting,100,0.593920,,
-100,average,random_permutations,Counting,100,0.592580,,
-100,worst,reverse_order_independent,Counting,100,0.597710,,
-100,best,all_equal,Radix,100,0.490580,,
-100,average,random_permutations,Radix,100,3.815550,,
-100,worst,reverse,Radix,100,3.809370,,
-250,best,sorted,Insertion,100,0.536320,0.000000,
-250,average,random_permutations,Insertion,100,23.432970,0.000000,
-250,worst,reverse,Insertion,100,41.136920,0.000000,
-250,best,sorted_order_independent,Selection,100,113.462290,31125.000000,0.003645
-250,average,random_permutations,Selection,100,114.863960,31125.000000,0.003690
-250,worst,reverse_order_independent,Selection,100,102.638060,31125.000000,0.003298
-250,best,sorted,Bubble,100,0.361290,249.000000,0.001451
-250,average,random_permutations,Bubble,100,68.430900,30903.810000,0.002214
-250,worst,reverse,Bubble,100,51.166380,31125.000000,0.001644
-250,best,sorted_representative,Merge,100,17.329460,0.000000,
-250,average,random_permutations,Merge,100,25.181360,0.000000,
-250,worst,reverse_representative,Merge,100,17.546220,0.000000,
-250,best,sorted_candidate,Quick median-of-three,100,3.549980,1757.000000,0.002020
-250,average,random_permutations,Quick median-of-three,100,10.203080,2336.560000,0.004367
-250,worst,all_equal,Quick median-of-three,100,28.944990,31623.000000,0.000915
-250,best,all_equal,Heap,100,1.314830,744.000000,0.001767
-250,average,random_permutations,Heap,100,13.744750,3213.150000,0.004278
-250,worst,reverse_representative,Heap,100,8.205280,3007.000000,0.002729
-250,best,sorted_order_independent,Counting,100,0.886360,,
-250,average,random_permutations,Counting,100,0.878130,,
-250,worst,reverse_order_independent,Counting,100,0.875550,,
-250,best,all_equal,Radix,100,0.752580,,
-250,average,random_permutations,Radix,100,8.673970,,
-250,worst,reverse,Radix,100,8.672350,,
-500,best,sorted,Insertion,100,0.669250,0.000000,
-500,average,random_permutations,Insertion,100,57.594500,0.000000,
-500,worst,reverse,Insertion,100,108.371780,0.000000,
-500,best,sorted_order_independent,Selection,100,308.032850,124750.000000,0.002469
-500,average,random_permutations,Selection,100,309.364240,124750.000000,0.002480
-500,worst,reverse_order_independent,Selection,100,308.113880,124750.000000,0.002470
-500,best,sorted,Bubble,100,0.676880,499.000000,0.001356
-500,average,random_permutations,Bubble,100,269.695630,124252.080000,0.002171
-500,worst,reverse,Bubble,100,203.022890,124750.000000,0.001627
-500,best,sorted_representative,Merge,100,35.508760,0.000000,
-500,average,random_permutations,Merge,100,53.240950,0.000000,
-500,worst,reverse_representative,Merge,100,36.015560,0.000000,
-500,best,sorted_candidate,Quick median-of-three,100,7.859890,4008.000000,0.001961
-500,average,random_permutations,Quick median-of-three,100,22.621130,5303.720000,0.004265
-500,worst,all_equal,Quick median-of-three,100,112.079620,125748.000000,0.000891
-500,best,all_equal,Heap,100,2.569670,1494.000000,0.001720
-500,average,random_permutations,Heap,100,30.832140,7427.470000,0.004151
-500,worst,reverse_representative,Heap,100,23.011330,7010.000000,0.003283
-500,best,sorted_order_independent,Counting,100,1.724460,,
-500,average,random_permutations,Counting,100,1.731010,,
-500,worst,reverse_order_independent,Counting,100,1.725420,,
-500,best,all_equal,Radix,100,1.398350,,
-500,average,random_permutations,Radix,100,17.202450,,
-500,worst,reverse,Radix,100,17.234940,,
-1000,best,sorted,Insertion,100,1.296500,0.000000,
-1000,average,random_permutations,Insertion,100,219.994180,0.000000,
-1000,worst,reverse,Insertion,100,427.464230,0.000000,
-1000,best,sorted_order_independent,Selection,100,1242.714220,499500.000000,0.002488
-1000,average,random_permutations,Selection,100,1244.978490,499500.000000,0.002492
-1000,worst,reverse_order_independent,Selection,100,1243.025480,499500.000000,0.002489
-1000,best,sorted,Bubble,100,1.298720,999.000000,0.001300
-1000,average,random_permutations,Bubble,100,1146.458960,498591.780000,0.002299
-1000,worst,reverse,Bubble,100,808.056620,499500.000000,0.001618
-1000,best,sorted_representative,Merge,100,72.714850,0.000000,
-1000,average,random_permutations,Merge,100,112.241600,0.000000,
-1000,worst,reverse_representative,Merge,100,74.156340,0.000000,
-1000,best,sorted_candidate,Quick median-of-three,100,17.074530,9009.000000,0.001895
-1000,average,random_permutations,Quick median-of-three,100,49.030480,11694.710000,0.004193
-1000,worst,all_equal,Quick median-of-three,100,435.522260,501498.000000,0.000868
-1000,best,all_equal,Heap,100,5.073380,2994.000000,0.001695
-1000,average,random_permutations,Heap,100,68.568150,16856.390000,0.004068
-1000,worst,reverse_representative,Heap,100,55.389390,15965.000000,0.003469
-1000,best,sorted_order_independent,Counting,100,3.218560,,
-1000,average,random_permutations,Counting,100,3.311180,,
-1000,worst,reverse_order_independent,Counting,100,3.218520,,
-1000,best,all_equal,Radix,100,2.702470,,
-1000,average,random_permutations,Radix,100,34.248800,,
-1000,worst,reverse,Radix,100,34.362370,,
-2000,best,sorted,Insertion,100,2.547080,0.000000,
-2000,average,random_permutations,Insertion,100,859.800310,0.000000,
-2000,worst,reverse,Insertion,100,1693.263590,0.000000,
-2000,best,sorted_order_independent,Selection,100,4992.010190,1999000.000000,0.002497
-2000,average,random_permutations,Selection,100,4996.294720,1999000.000000,0.002499
-2000,worst,reverse_order_independent,Selection,100,4989.344080,1999000.000000,0.002496
-2000,best,sorted,Bubble,100,2.549080,1999.000000,0.001275
-2000,average,random_permutations,Bubble,100,5119.681300,1996896.880000,0.002564
-2000,worst,reverse,Bubble,100,3180.482370,1999000.000000,0.001591
-2000,best,sorted_representative,Merge,100,149.444560,0.000000,
-2000,average,random_permutations,Merge,100,236.032450,0.000000,
-2000,worst,reverse_representative,Merge,100,151.893140,0.000000,
-2000,best,sorted_candidate,Quick median-of-three,100,37.142410,20010.000000,0.001856
-2000,average,random_permutations,Quick median-of-three,100,106.677520,25801.030000,0.004135
-2000,worst,all_equal,Quick median-of-three,100,1710.000590,2002998.000000,0.000854
-2000,best,all_equal,Heap,100,10.272500,5994.000000,0.001714
-2000,average,random_permutations,Heap,100,150.044790,37702.640000,0.003980
-2000,worst,reverse_representative,Heap,100,119.993750,35964.000000,0.003336
-2000,best,sorted_order_independent,Counting,100,6.396080,,
-2000,average,random_permutations,Counting,100,6.586030,,
-2000,worst,reverse_order_independent,Counting,100,6.330050,,
-2000,best,all_equal,Radix,100,5.311160,,
-2000,average,random_permutations,Radix,100,89.275010,,
-2000,worst,reverse,Radix,100,88.595880,,
-5000,best,sorted,Insertion,100,6.359880,0.000000,
-5000,average,random_permutations,Insertion,100,5286.471960,0.000000,
-5000,worst,reverse,Insertion,100,10501.983770,0.000000,
-5000,best,sorted_order_independent,Selection,100,31289.010130,12497500.000000,0.002504
-5000,average,random_permutations,Selection,100,31291.493370,12497500.000000,0.002504
-5000,worst,reverse_order_independent,Selection,100,31251.150460,12497500.000000,0.002501
-5000,best,sorted,Bubble,100,6.310070,4999.000000,0.001262
-5000,average,random_permutations,Bubble,100,36238.294580,12492664.710000,0.002901
-5000,worst,reverse,Bubble,100,19550.581240,12497500.000000,0.001564
-5000,best,sorted_representative,Merge,100,391.118150,0.000000,
-5000,average,random_permutations,Merge,100,629.431110,0.000000,
-5000,worst,reverse_representative,Merge,100,393.577680,0.000000,
-5000,best,sorted_candidate,Quick median-of-three,100,103.311230,57726.000000,0.001790
-5000,average,random_permutations,Quick median-of-three,100,294.246320,72603.820000,0.004053
-5000,worst,all_equal,Quick median-of-three,100,10531.990910,12507498.000000,0.000842
-5000,best,all_equal,Heap,100,25.142420,14994.000000,0.001677
-5000,average,random_permutations,Heap,100,415.226780,107684.450000,0.003856
-5000,worst,reverse_representative,Heap,100,322.602260,103227.000000,0.003125
-5000,best,sorted_order_independent,Counting,100,15.969250,,
-5000,average,random_permutations,Counting,100,17.436330,,
-5000,worst,reverse_order_independent,Counting,100,15.879980,,
-5000,best,all_equal,Radix,100,13.336240,,
-5000,average,random_permutations,Radix,100,230.854400,,
-5000,worst,reverse,Radix,100,230.777330,,
-10000,best,sorted,Insertion,100,12.556700,0.000000,
-10000,average,random_permutations,Insertion,100,21011.739120,0.000000,
-10000,worst,reverse,Insertion,100,41900.215130,0.000000,
-10000,best,sorted_order_independent,Selection,100,125271.168970,49995000.000000,0.002506
-10000,average,random_permutations,Selection,100,125260.693200,49995000.000000,0.002505
-10000,worst,reverse_order_independent,Selection,100,125138.406310,49995000.000000,0.002503
-10000,best,sorted,Bubble,100,12.576080,9999.000000,0.001258
-10000,average,random_permutations,Bubble,100,150792.803270,49985023.720000,0.003017
-10000,worst,reverse,Bubble,100,78049.575460,49995000.000000,0.001561
-10000,best,sorted_representative,Merge,100,793.133140,0.000000,
-10000,average,random_permutations,Merge,100,1316.708610,0.000000,
-10000,worst,reverse_representative,Merge,100,806.290390,0.000000,
-10000,best,sorted_candidate,Quick median-of-three,100,221.114350,125439.000000,0.001763
-10000,average,random_permutations,Quick median-of-three,100,630.458900,157312.490000,0.004008
-10000,worst,all_equal,Quick median-of-three,100,41902.569450,50014998.000000,0.000838
-10000,best,all_equal,Heap,100,50.136790,29994.000000,0.001672
-10000,average,random_permutations,Heap,100,893.400390,235375.350000,0.003796
-10000,worst,reverse_representative,Heap,100,674.679900,226682.000000,0.002976
-10000,best,sorted_order_independent,Counting,100,32.563340,,
-10000,average,random_permutations,Counting,100,42.304670,,
-10000,worst,reverse_order_independent,Counting,100,32.000900,,
-10000,best,all_equal,Radix,100,26.388750,,
-10000,average,random_permutations,Radix,100,474.270370,,
-10000,worst,reverse,Radix,100,473.375570,,
+100,best,sorted,Insertion,100,0.405820,99.000000,0.004099
+100,average,random_permutations,Insertion,100,4.845030,2592.550000,0.001869
+100,worst,reverse,Insertion,100,7.414110,4950.000000,0.001498
+100,best,sorted_order_independent,Selection,100,17.872620,4950.000000,0.003611
+100,average,random_permutations,Selection,100,19.320960,4950.000000,0.003903
+100,worst,reverse_order_independent,Selection,100,18.369760,4950.000000,0.003711
+100,best,sorted,Bubble,100,0.197400,99.000000,0.001994
+100,average,random_permutations,Bubble,100,22.198150,4879.200000,0.004550
+100,worst,reverse,Bubble,100,13.448110,4950.000000,0.002717
+100,best,sorted_representative,Merge,100,11.124160,356.000000,0.031248
+100,average,random_permutations,Merge,100,15.646190,541.550000,0.028891
+100,worst,reverse_representative,Merge,100,11.293060,316.000000,0.035738
+100,best,sorted_candidate,Quick median-of-three,100,2.019130,606.000000,0.003332
+100,average,random_permutations,Quick median-of-three,100,4.746590,788.510000,0.006020
+100,worst,all_equal,Quick median-of-three,100,6.577680,5148.000000,0.001278
+100,best,all_equal,Heap,100,0.746710,294.000000,0.002540
+100,average,random_permutations,Heap,100,6.306840,1026.570000,0.006144
+100,worst,reverse_representative,Heap,100,2.788580,944.000000,0.002954
+100,best,sorted_order_independent,Counting,100,0.524590,,
+100,average,random_permutations,Counting,100,0.526910,,
+100,worst,reverse_order_independent,Counting,100,0.527380,,
+100,best,all_equal,Radix,100,0.479300,,
+100,average,random_permutations,Radix,100,3.384090,,
+100,worst,reverse,Radix,100,3.379440,,
+250,best,sorted,Insertion,100,0.751350,249.000000,0.003017
+250,average,random_permutations,Insertion,100,20.413920,15699.970000,0.001300
+250,worst,reverse,Insertion,100,37.277220,31125.000000,0.001198
+250,best,sorted_order_independent,Selection,100,100.000840,31125.000000,0.003213
+250,average,random_permutations,Selection,100,102.538180,31125.000000,0.003294
+250,worst,reverse_order_independent,Selection,100,100.524190,31125.000000,0.003230
+250,best,sorted,Bubble,100,0.332590,249.000000,0.001336
+250,average,random_permutations,Bubble,100,84.338500,30903.810000,0.002729
+250,worst,reverse,Bubble,100,56.776550,31125.000000,0.001824
+250,best,sorted_representative,Merge,100,17.829580,1011.000000,0.017636
+250,average,random_permutations,Merge,100,25.780810,1679.130000,0.015354
+250,worst,reverse_representative,Merge,100,17.943920,983.000000,0.018254
+250,best,sorted_candidate,Quick median-of-three,100,3.570000,1757.000000,0.002032
+250,average,random_permutations,Quick median-of-three,100,10.207490,2336.560000,0.004369
+250,worst,all_equal,Quick median-of-three,100,28.880440,31623.000000,0.000913
+250,best,all_equal,Heap,100,1.316710,744.000000,0.001770
+250,average,random_permutations,Heap,100,13.799940,3213.150000,0.004295
+250,worst,reverse_representative,Heap,100,8.434030,3007.000000,0.002805
+250,best,sorted_order_independent,Counting,100,0.883510,,
+250,average,random_permutations,Counting,100,0.879770,,
+250,worst,reverse_order_independent,Counting,100,0.885200,,
+250,best,all_equal,Radix,100,0.722950,,
+250,average,random_permutations,Radix,100,8.646760,,
+250,worst,reverse,Radix,100,8.612650,,
+500,best,sorted,Insertion,100,1.084420,499.000000,0.002173
+500,average,random_permutations,Insertion,100,57.034130,62835.330000,0.000908
+500,worst,reverse,Insertion,100,109.203110,124750.000000,0.000875
+500,best,sorted_order_independent,Selection,100,307.831830,124750.000000,0.002468
+500,average,random_permutations,Selection,100,311.039640,124750.000000,0.002493
+500,worst,reverse_order_independent,Selection,100,307.586160,124750.000000,0.002466
+500,best,sorted,Bubble,100,0.470010,499.000000,0.000942
+500,average,random_permutations,Bubble,100,213.278460,124252.080000,0.001716
+500,worst,reverse,Bubble,100,223.121980,124750.000000,0.001789
+500,best,sorted_representative,Merge,100,36.304790,2272.000000,0.015979
+500,average,random_permutations,Merge,100,54.427710,3854.590000,0.014120
+500,worst,reverse_representative,Merge,100,36.407210,2216.000000,0.016429
+500,best,sorted_candidate,Quick median-of-three,100,7.805790,4008.000000,0.001948
+500,average,random_permutations,Quick median-of-three,100,22.628190,5303.720000,0.004266
+500,worst,all_equal,Quick median-of-three,100,112.316290,125748.000000,0.000893
+500,best,all_equal,Heap,100,2.565600,1494.000000,0.001717
+500,average,random_permutations,Heap,100,30.869380,7427.470000,0.004156
+500,worst,reverse_representative,Heap,100,22.902830,7010.000000,0.003267
+500,best,sorted_order_independent,Counting,100,1.727120,,
+500,average,random_permutations,Counting,100,1.732280,,
+500,worst,reverse_order_independent,Counting,100,1.728120,,
+500,best,all_equal,Radix,100,1.398530,,
+500,average,random_permutations,Radix,100,17.317000,,
+500,worst,reverse,Radix,100,17.304050,,
+1000,best,sorted,Insertion,100,2.128740,999.000000,0.002131
+1000,average,random_permutations,Insertion,100,219.073790,250585.740000,0.000874
+1000,worst,reverse,Insertion,100,428.784900,499500.000000,0.000858
+1000,best,sorted_order_independent,Selection,100,1247.085550,499500.000000,0.002497
+1000,average,random_permutations,Selection,100,1254.310320,499500.000000,0.002511
+1000,worst,reverse_order_independent,Selection,100,1243.568490,499500.000000,0.002490
+1000,best,sorted,Bubble,100,0.888930,999.000000,0.000890
+1000,average,random_permutations,Bubble,100,761.622640,498591.780000,0.001528
+1000,worst,reverse,Bubble,100,880.656030,499500.000000,0.001763
+1000,best,sorted_representative,Merge,100,73.652940,5044.000000,0.014602
+1000,average,random_permutations,Merge,100,110.320450,8704.550000,0.012674
+1000,worst,reverse_representative,Merge,100,70.869550,4932.000000,0.014369
+1000,best,sorted_candidate,Quick median-of-three,100,17.064750,9009.000000,0.001894
+1000,average,random_permutations,Quick median-of-three,100,49.362720,11694.710000,0.004221
+1000,worst,all_equal,Quick median-of-three,100,436.051010,501498.000000,0.000869
+1000,best,all_equal,Heap,100,5.098290,2994.000000,0.001703
+1000,average,random_permutations,Heap,100,68.539160,16856.390000,0.004066
+1000,worst,reverse_representative,Heap,100,55.282730,15965.000000,0.003463
+1000,best,sorted_order_independent,Counting,100,3.209820,,
+1000,average,random_permutations,Counting,100,3.307460,,
+1000,worst,reverse_order_independent,Counting,100,3.220050,,
+1000,best,all_equal,Radix,100,2.701470,,
+1000,average,random_permutations,Radix,100,34.630130,,
+1000,worst,reverse,Radix,100,34.135510,,
+2000,best,sorted,Insertion,100,4.266890,1999.000000,0.002135
+2000,average,random_permutations,Insertion,100,858.334330,1002054.400000,0.000857
+2000,worst,reverse,Insertion,100,1695.363180,1999000.000000,0.000848
+2000,best,sorted_order_independent,Selection,100,5021.644210,1999000.000000,0.002512
+2000,average,random_permutations,Selection,100,5039.764830,1999000.000000,0.002521
+2000,worst,reverse_order_independent,Selection,100,5001.422610,1999000.000000,0.002502
+2000,best,sorted,Bubble,100,1.724100,1999.000000,0.000862
+2000,average,random_permutations,Bubble,100,2880.852890,1996896.880000,0.001443
+2000,worst,reverse,Bubble,100,3600.444290,1999000.000000,0.001801
+2000,best,sorted_representative,Merge,100,143.171580,11088.000000,0.012912
+2000,average,random_permutations,Merge,100,231.856880,19415.050000,0.011942
+2000,worst,reverse_representative,Merge,100,144.193860,10864.000000,0.013273
+2000,best,sorted_candidate,Quick median-of-three,100,36.976320,20010.000000,0.001848
+2000,average,random_permutations,Quick median-of-three,100,107.139710,25801.030000,0.004153
+2000,worst,all_equal,Quick median-of-three,100,1706.790520,2002998.000000,0.000852
+2000,best,all_equal,Heap,100,10.084930,5994.000000,0.001683
+2000,average,random_permutations,Heap,100,150.106440,37702.640000,0.003981
+2000,worst,reverse_representative,Heap,100,118.949030,35964.000000,0.003307
+2000,best,sorted_order_independent,Counting,100,6.391790,,
+2000,average,random_permutations,Counting,100,6.546930,,
+2000,worst,reverse_order_independent,Counting,100,6.317830,,
+2000,best,all_equal,Radix,100,5.306310,,
+2000,average,random_permutations,Radix,100,89.150650,,
+2000,worst,reverse,Radix,100,88.714610,,
+5000,best,sorted,Insertion,100,10.469400,4999.000000,0.002094
+5000,average,random_permutations,Insertion,100,5283.771500,6254266.770000,0.000845
+5000,worst,reverse,Insertion,100,10506.532100,12497500.000000,0.000841
+5000,best,sorted_order_independent,Selection,100,31509.131480,12497500.000000,0.002521
+5000,average,random_permutations,Selection,100,31575.571800,12497500.000000,0.002527
+5000,worst,reverse_order_independent,Selection,100,31368.643990,12497500.000000,0.002510
+5000,best,sorted,Bubble,100,4.264640,4999.000000,0.000853
+5000,average,random_permutations,Bubble,100,20459.889960,12492664.710000,0.001638
+5000,worst,reverse,Bubble,100,22394.119110,12497500.000000,0.001792
+5000,best,sorted_representative,Merge,100,367.180810,32004.000000,0.011473
+5000,average,random_permutations,Merge,100,622.131780,55231.750000,0.011264
+5000,worst,reverse_representative,Merge,100,371.991460,29804.000000,0.012481
+5000,best,sorted_candidate,Quick median-of-three,100,103.123600,57726.000000,0.001786
+5000,average,random_permutations,Quick median-of-three,100,294.136850,72603.820000,0.004051
+5000,worst,all_equal,Quick median-of-three,100,10522.185820,12507498.000000,0.000841
+5000,best,all_equal,Heap,100,25.139720,14994.000000,0.001677
+5000,average,random_permutations,Heap,100,414.945360,107684.450000,0.003853
+5000,worst,reverse_representative,Heap,100,321.582790,103227.000000,0.003115
+5000,best,sorted_order_independent,Counting,100,16.009770,,
+5000,average,random_permutations,Counting,100,17.491440,,
+5000,worst,reverse_order_independent,Counting,100,15.813480,,
+5000,best,all_equal,Radix,100,13.337170,,
+5000,average,random_permutations,Radix,100,232.098050,,
+5000,worst,reverse,Radix,100,230.850800,,
+10000,best,sorted,Insertion,100,20.889230,9999.000000,0.002089
+10000,average,random_permutations,Insertion,100,21004.004610,24997114.680000,0.000840
+10000,worst,reverse,Insertion,100,41891.146840,49995000.000000,0.000838
+10000,best,sorted_order_independent,Selection,100,126267.919080,49995000.000000,0.002526
+10000,average,random_permutations,Selection,100,126478.059980,49995000.000000,0.002530
+10000,worst,reverse_order_independent,Selection,100,125465.150400,49995000.000000,0.002510
+10000,best,sorted,Bubble,100,8.520840,9999.000000,0.000852
+10000,average,random_permutations,Bubble,100,103520.646830,49985023.720000,0.002071
+10000,worst,reverse,Bubble,100,89529.845030,49995000.000000,0.001791
+10000,best,sorted_representative,Merge,100,750.145280,69008.000000,0.010870
+10000,average,random_permutations,Merge,100,1295.733780,120450.020000,0.010757
+10000,worst,reverse_representative,Merge,100,757.005870,64608.000000,0.011717
+10000,best,sorted_candidate,Quick median-of-three,100,220.599450,125439.000000,0.001759
+10000,average,random_permutations,Quick median-of-three,100,630.390450,157312.490000,0.004007
+10000,worst,all_equal,Quick median-of-three,100,41897.991110,50014998.000000,0.000838
+10000,best,all_equal,Heap,100,50.142270,29994.000000,0.001672
+10000,average,random_permutations,Heap,100,892.588590,235375.350000,0.003792
+10000,worst,reverse_representative,Heap,100,674.641350,226682.000000,0.002976
+10000,best,sorted_order_independent,Counting,100,32.556960,,
+10000,average,random_permutations,Counting,100,42.334550,,
+10000,worst,reverse_order_independent,Counting,100,32.038980,,
+10000,best,all_equal,Radix,100,26.331160,,
+10000,average,random_permutations,Radix,100,473.788840,,
+10000,worst,reverse,Radix,100,472.758460,,

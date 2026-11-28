@@ -1,11 +1,11 @@
-a.out: Timing_Cases.o insertion_merge.o QuickSort.o binaryHeap_PiorityQueue.o linerSorting.o elementary_sorts.o
-	g++ Timing_Cases.o insertion_merge.o QuickSort.o binaryHeap_PiorityQueue.o linerSorting.o elementary_sorts.o -o a.out
+a.out: Timing_Cases.o InsertionSort.o QuickSort.o binaryHeap_PiorityQueue.o linerSorting.o SelectionSort.o mergeSort.o bubbleSort.o
+	g++ Timing_Cases.o InsertionSort.o QuickSort.o binaryHeap_PiorityQueue.o linerSorting.o SelectionSort.o mergeSort.o bubbleSort.o -o a.out
 
 Timing_Cases.o: Timing_Cases.cc Timing_Cases.h HeapSortHeader.h
 	g++ -std=c++17 -O2 -c Timing_Cases.cc
 
-insertion_merge.o: insertion_merge.cc Timing_Cases.h
-	g++ -std=c++17 -O2 -c insertion_merge.cc
+InsertionSort.o: InsertionSort.cc Timing_Cases.h
+	g++ -std=c++17 -O2 -c InsertionSort.cc
 
 QuickSort.o: QuickSort.cc Timing_Cases.h
 	g++ -std=c++17 -O2 -c QuickSort.cc
@@ -16,8 +16,14 @@ binaryHeap_PiorityQueue.o: binaryHeap_PiorityQueue.cc HeapSortHeader.h Timing_Ca
 linerSorting.o: linerSorting.cc Timing_Cases.h
 	g++ -std=c++17 -O2 -c linerSorting.cc
 
-elementary_sorts.o: elementary_sorts.cc Timing_Cases.h
-	g++ -std=c++17 -O2 -c elementary_sorts.cc
+SelectionSort.o: SelectionSort.cc Timing_Cases.h
+	g++ -std=c++17 -O2 -c SelectionSort.cc
+
+mergeSort.o: mergeSort.cc Timing_Cases.h
+	g++ -std=c++17 -O2 -c mergeSort.cc
+
+bubbleSort.o: bubbleSort.cc Timing_Cases.h
+	g++ -std=c++17 -O2 -c bubbleSort.cc
 
 benchmark: a.out
 	./a.out
