@@ -53,11 +53,11 @@ void run(int algorithm, vector<int>& data, Count* comparisons) {
 			}
 		case 6:
 			//runs counting sort
-			data = CS(data, static_cast<int>(data.size()) - 1);
+			data = countingSort(data);
 			break;
 		case 7:
 			//runs radix sort
-			data = RS(data, 10, Placement::reverseTravel).val;
+			data = radixSort(data, 10);
 			break;
 		default:
 			//resets golbal pointer

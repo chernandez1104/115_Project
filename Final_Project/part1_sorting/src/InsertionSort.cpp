@@ -1,4 +1,4 @@
-#include "../Celeste/Timing_Cases.h"
+#include "Timing_Cases.h"
 using namespace std;
 
 void insertionSort(vector<int>& data)

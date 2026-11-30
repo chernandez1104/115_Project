@@ -13,7 +13,7 @@ void insertionSort(std::vector<int>& data);
 void mergeSort(std::vector<int>& data, int left, int right);
 void selectionSort(std::vector<int>& data);
 void bubbleSort(std::vector<int>& data);
-void QS(std::vector<int>& data);
+void QuickSort(std::vector<int>& data);
 enum class Placement { reverseTravel, fowradExperiment };
 struct Radix {
 	std::vector<int> val;
@@ -21,6 +21,6 @@ struct Radix {
 	std::vector<int> second;
 	size_t passes = 0;
 };
-std::vector<int> CS(const std::vector<int>& input, int maxKey);
-Radix RS(const std::vector<int>& input, int base, Placement place);
+std::vector<int> countingSort(std::vector<int> a);
+std::vector<int> radixSort(std::vector<int> a, int base);
 #endif

@@ -1,5 +1,5 @@
-a.out: Timing_Cases.o InsertionSort.o QuickSort.o HeapSort.o linerSorting.o SelectionSort.o mergeSort.o bubbleSort.o CountSort.o RadixSort.o
-	g++ Timing_Cases.o InsertionSort.o QuickSort.o HeapSort.o linerSorting.o SelectionSort.o mergeSort.o bubbleSort.o CountSort.o RadixSort.o -o a.out
+a.out: Timing_Cases.o InsertionSort.o QuickSort.o HeapSort.o SelectionSort.o mergeSort.o bubbleSort.o CountingSort.o RadixSort.o
+	g++ Timing_Cases.o InsertionSort.o QuickSort.o HeapSort.o SelectionSort.o mergeSort.o bubbleSort.o CountingSort.o RadixSort.o -o a.out
 
 Timing_Cases.o: Timing_Cases.cpp Timing_Cases.h HeapSortHeader.h
 	g++ -std=c++17 -O2 -c Timing_Cases.cpp
@@ -20,12 +20,12 @@ mergeSort.o: mergeSort.cpp Timing_Cases.h
 	g++ -std=c++17 -O2 -c mergeSort.cpp
 
 bubbleSort.o: bubbleSort.cpp Timing_Cases.h
-	g++ -std=c++17 -O2 -c mergeSort.cpp
+	g++ -std=c++17 -O2 -c bubbleSort.cpp
 
-CountSort.o: CountSort.cpp Timing_Cases.h
-	g++ -std=c++17 -O2 -c CountSort.cpp
+CountingSort.o: CountingSort.cpp Timing_Cases.h
+	g++ -std=c++17 -O2 -c CountingSort.cpp
 
-RadixSort.o: RadixSort.cpp Timming_Cases.h
+RadixSort.o: RadixSort.cpp Timing_Cases.h
 	g++ -std=c++17 -O2 -c RadixSort.cpp
 
 benchmark: a.out
