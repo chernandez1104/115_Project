@@ -70,9 +70,7 @@ void run(int algorithm, vector<int>& data, Count* comparisons) {
 int main(int argc, char* argv[]) {
 	try {
 		// Default input sizes.
-		vector<int> sizes = {
-			100, 250, 500, 1000, 2000, 5000, 10000
-		};
+		vector<int> sizes = {100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 80000, 100000};
 
 		// If sizes are provided on the command line, use those instead.
 		if (argc > 1) {
