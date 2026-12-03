@@ -10,7 +10,7 @@
 -**OS:** Windows 11 version 26H2
 ## How to Run Part 1:
 This is comparing insertion sort, selection sort, bubble sort, merge sort, quicksort, heapsort, counting sort, and radix sort.
-The program compares averaage runtime and key comparison for comparison based sorts.
+The program compares average runtime and key comparison for comparison based sorts.
 ### Compile 
 From the starting directory:
 ```bash
@@ -18,7 +18,7 @@ cd part1_sorting/src
 make
 ```
 ### Run
-with no arguments provided in the command line it will run the default sizes of 100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 80000, 100000
+With no arguments provided in the command line it will run the default sizes of 100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 80000, 100000
 ```bash
 make benchmark
 ```
@@ -44,10 +44,10 @@ make clean
 It will ensure that when recompiled it will be clean, ensure to run the command when recompiling the code as `sorting_results.csv` will overwrite the previous one or rename the file.
 
 ## How to Run Part 2:
-This program determines weather two different elements in an array sum to a target value.
+This program determines whether two different elements in an array sum to a target value.
 It has two implementations:
 1. **Brute Force:** Checks pairs of elements. Its worst-case running time is O(n²), and it uses O(1) extra space.
-2. **optimized solution:** Sorts a copy of the array using merge sort, then searches using two pointers. Its worst-case running time is O(n log n), and it uses O(n) extra space.
+2. **Optimized solution:** Sorts a copy of the array using merge sort, then searches using two pointers. Its worst-case running time is O(n log n), and it uses O(n) extra space.
 ### Compile
 ```bash
 g++ main.cpp
@@ -75,11 +75,11 @@ Both functions should return the same answer. Results are printed to the termina
 
 ### Step One: generate and open csv
 1. Run part 1 program to get `sorting_results.csv`
-2. open csv into excel
+2. Open csv into excel
 ### Step Two: create a run time pivot table
-1. click inside the csv data
-2. select insert pivot table, you might need to have the file convert in excel because it might just upload as a read only
-3. choose a new worksheet
+1. Click inside the csv data
+2. Select insert pivot table, you might need to have the file convert in excel because it might just upload as a read only
+3. Choose a new worksheet
 4. Place the fields as follows:
    | Field | PivotTable area |
    |---|---|
@@ -87,9 +87,9 @@ Both functions should return the same answer. Results are printed to the termina
    | `algorithm` | Columns |
    | `average_time_microseconds` | Values |
    | `case` | Filters |
-5. filter case to best, worst, and average when  make the separate graphs
+5. Filter case to best, worst, and average when  make the separate graphs
 ### Step Three: Creating the graphs
-1. select the from inside the pivot table and insert a chart
+1. Select the from inside the pivot table and insert a chart.
 2. Use input size for the horizontal axis and average time in microseconds for the vertical axis.
 3. Create a separate graph for each of the three case selections.
 4. Add a title, axis labels, a legend, and a numbered caption.
