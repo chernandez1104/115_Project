@@ -2,7 +2,7 @@
 ## Team Information
 -**Team Name:**  Team 3
 -**Team Members:** Celeste Hernandez, Ella Siadto, Manuel Escandon, Mary Zamora, Vanessa Diaz
-## Language + Enviorment: 
+## Language + Enviornment: 
 -**Language:** c++
 -**Compilers:** `g++` and `make`
 -**CPU:** AMD Ryzen 7 5800x 8-core
@@ -10,15 +10,15 @@
 -**OS:** Windows 11 version 26H2
 ## How to Run Part 1:
 This is comparing insertion sort, selection sort, bubble sort, merge sort, quicksort, heapsort, counting sort, and radix sort.
-The program compares avergage runtime and key comparision for comparison based sorts.
+The program compares averaage runtime and key comparison for comparison based sorts.
 ### Compile 
-From the starting dictory:
+From the starting directory:
 ```bash
 cd part1_sorting/src
 make
 ```
 ### Run
-with no arguments provied in the command line it will run the defult sizes of 100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 80000, 100000
+with no arguments provided in the command line it will run the default sizes of 100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 80000, 100000
 ```bash
 make benchmark
 ```
@@ -26,17 +26,17 @@ or
 ```bash
 ./a.out
 ```
-To give command line aguments run it like this
+To give command line arguments run it like this
 ```bash
 ./a.out 100 500
 ```
-The timming code accepts sizes from 2 to 1000000. Large inputs can take a long time for quadratic sorts. QuickSort may also exhaust stact on larger inputs.
+The timing code accepts sizes from 2 to 1000000. Large inputs can take a long time for quadratic sorts. QuickSort may also exhaust stact on larger inputs.
 ### Output
 The program creates
 ```text
 sorting_results.csv
 ```
-It will hold the average time out of 100 runs for each input size and input order. It saves the results in the diectroy where the program runs.
+It will hold the average time out of 100 runs for each input size and input order. It saves the results in the directory where the program runs.
 ### Clean
 ```bash
 make clean
@@ -44,10 +44,10 @@ make clean
 It will ensure that when recompiled it will be clean, ensure to run the command when recompiling the code as `sorting_results.csv` will overwrite the previous one or rename the file.
 
 ## How to Run Part 2:
-This program determins weather two diffrent elements in an array sum to a target value.
+This program determines weather two different elements in an array sum to a target value.
 It has two implementations:
 1. **Brute Force:** Checks pairs of elements. Its worst-case running time is O(n²), and it uses O(1) extra space.
-2. **optimizzed solution:** Sorts a copy of the array using merge sort, then searches using two pointers. Its worst-case running time is O(n log n), and it uses O(n) extra space.
+2. **optimized solution:** Sorts a copy of the array using merge sort, then searches using two pointers. Its worst-case running time is O(n log n), and it uses O(n) extra space.
 ### Compile
 ```bash
 g++ main.cpp
@@ -56,7 +56,7 @@ g++ main.cpp
 ```bash
 ./a.out
 ```
-This program does not take command line arguments so to test a diffrent input, target will need to be changed in the program.
+This program does not take command line arguments so to test a different input, target will need to be changed in the program.
 
 ### Example Output
 change the target to 20
@@ -76,9 +76,9 @@ Both functions should return the same answer. Results are printed to the termina
 ### Step One: generate and open csv
 1. Run part 1 program to get `sorting_results.csv`
 2. open csv into excel
-### Step Two: create a run time piviot table
+### Step Two: create a run time pivot table
 1. click inside the csv data
-2. select insert piviot table, you might need to have the file convert in excel because it might just upload as a read only
+2. select insert pivot table, you might need to have the file convert in excel because it might just upload as a read only
 3. choose a new worksheet
 4. Place the fields as follows:
    | Field | PivotTable area |
@@ -87,9 +87,9 @@ Both functions should return the same answer. Results are printed to the termina
    | `algorithm` | Columns |
    | `average_time_microseconds` | Values |
    | `case` | Filters |
-5. filter case to best, worst, and average when  make the seperate graphs
+5. filter case to best, worst, and average when  make the separate graphs
 ### Step Three: Creating the graphs
-1. select the from inside the piviot table and insert a chart
+1. select the from inside the pivot table and insert a chart
 2. Use input size for the horizontal axis and average time in microseconds for the vertical axis.
 3. Create a separate graph for each of the three case selections.
 4. Add a title, axis labels, a legend, and a numbered caption.
